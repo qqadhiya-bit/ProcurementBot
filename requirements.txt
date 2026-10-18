@@ -1,0 +1,7 @@
+python-telegram-bot
+python-dotenv
+langchain-chroma
+langchain-community
+langchain-core
+langchain-groq
+sentence-transformers
