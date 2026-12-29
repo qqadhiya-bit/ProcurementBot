@@ -1,2 +1,12 @@
+# Environment
 .env
+.env.*
+*.save
+
+# Python
+venv/
 __pycache__/
+*.pyc
+
+# ChromaDB
+chroma_db_kebijakan_pbj/
