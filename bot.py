@@ -246,7 +246,7 @@ def ask_rag(query):
 
     # Tambahkan teks sumber di bagian bawah
     if sources:
-        source_text = "\n\n📚 Sumber:"
+        source_text = "\n\nSumber:"
 
         for bab, sub_bab in sources[:3]:
             if bab and sub_bab:
